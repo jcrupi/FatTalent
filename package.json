@@ -1,0 +1,28 @@
+{
+  "name": "fattalent",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter \"*\" dev",
+    "dev:api": "bun run --cwd apps/api dev",
+    "dev:ui": "bun run --cwd apps/ui dev",
+    "dev:fatapp": "bun run --cwd apps/api dev & bun run --cwd apps/ui dev",
+    "dev:geni": "bun run --cwd apps/geni-assessment dev",
+    "dev:widget": "bun run --cwd apps/widget dev",
+    "build:widget": "bun run --cwd apps/widget build",
+    "dev:split": "concurrently -k -n FATAPP,GENI \"bun run dev:fatapp\" \"bun run dev:geni\"",
+    "build": "bun run --filter \"*\" build",
+    "test": "bun run --cwd packages/core-ports test",
+    "test:all": "bun run --filter \"*\" test",
+    "typecheck": "bun run --filter \"*\" typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "concurrently": "^8.2.2",
+    "typescript": "^5.5.0"
+  }
+}

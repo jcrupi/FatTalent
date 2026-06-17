@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Geni Talent Assessment Widget — Standalone Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; background: #fff; color: #1e293b; }
+    code { background: #f1f5f9; padding: 0.15rem 0.4rem; border-radius: 0.25rem; }
+  </style>
+</head>
+<body>
+  <h1>Geni embed demo</h1>
+  <p>This page uses the same contract as a customer career site:</p>
+  <pre><code>&lt;div data-geni="talent-assessment" ...&gt;&lt;/div&gt;
+&lt;script src="http://localhost:4100/talent-assessment.js"&gt;&lt;/script&gt;</code></pre>
+
+  <div
+    data-geni="talent-assessment"
+    data-tenant="demo"
+    data-job-id="10000001-0001-4001-8001-000000000001"
+    data-job-slug="healthcare-cloud-architect"
+    data-application-id="demo-app-id"
+    data-mode="inline"
+    data-theme="light"
+    data-fatapp-base="http://localhost:3000"
+    data-geni-base="http://localhost:4100"
+  ></div>
+
+  <script src="http://localhost:4100/talent-assessment.js" async></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "@fattalent/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "echo 'No compile step needed for Bun runtime (production image uses source + pre-built UI assets)'",
+    "seed": "bun run src/seed.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.1.1",
+    "@elysiajs/static": "^1.1.0",
+    "@elysiajs/swagger": "^1.1.5",
+    "elysia": "^1.1.25",
+    "@fattalent/domain": "workspace:*",
+    "@fattalent/core-ports": "workspace:*",
+    "@fattalent/management": "workspace:*",
+    "@fattalent/adapter-workday": "workspace:*",
+    "@fattalent/assessment-engine": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/bun": "latest"
+  }
+}

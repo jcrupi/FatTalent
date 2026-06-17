@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  background-color: #ffffff;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #1e293b;
+}
+
+.card {
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.job-description-html h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.job-description-html h3:first-child {
+  margin-top: 0;
+}
+
+.job-description-html p {
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+
+.job-description-html ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.job-description-html li {
+  margin-bottom: 0.35rem;
+  line-height: 1.6;
+}
+
+.job-description-html .lead {
+  font-size: 1.125rem;
+  color: #475569;
+}
+
+
+.result-card {
+  border-left: 4px solid #22c55e;
+}
+
+.score {
+  font-variant-numeric: tabular-nums;
+}

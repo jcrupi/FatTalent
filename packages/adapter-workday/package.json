@@ -1,0 +1,22 @@
+{
+  "name": "@fattalent/adapter-workday",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fattalent/core-ports": "workspace:*",
+    "@fattalent/domain": "workspace:*",
+    "@fattalent/management": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
